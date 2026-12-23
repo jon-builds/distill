@@ -76,7 +76,7 @@ Clone or download this repository to your local machine. All necessary files inc
 1. Open Chrome and navigate to `chrome://extensions/`
 2. Enable "Developer mode" using the toggle in the top-right corner
 3. Click "Load unpacked"
-4. Select the `youtube-transcript-extension` folder
+4. Select the folder you cloned or downloaded (the one with `manifest.json` in it, at the repo root)
 5. The extension should now appear in your extensions list
 
 ## Usage
@@ -187,7 +187,7 @@ The output will be whatever your AI model generates based on your custom prompt.
 - Try clicking the extension button again
 
 **Extension doesn't appear or won't load**
-- Check that all files are in the `youtube-transcript-extension` folder
+- Check that you selected the repo root folder, the one containing `manifest.json`
 - Verify icon files (icon16.png, icon48.png, icon128.png) exist
 - Try reloading the extension from `chrome://extensions/`
 
@@ -235,6 +235,13 @@ The output will be whatever your AI model generates based on your custom prompt.
 ### Assets
 - `icon.svg` - Icon source file (for customization)
 - `icon16.png`, `icon48.png`, `icon128.png` - Extension icons (included)
+- `create_icons.py` - Generates the PNG icons
+- `store-screenshots/` - Chrome Web Store promo tiles and screenshots (HTML sources and PNGs)
+
+### Docs
+- `docs/youtube-dom-layout.md` - YouTube transcript DOM reference: the selectors Distill relies on and a dated history of layout breakages and fixes. Read this first when extraction breaks
+- `CHANGELOG.md` - Version history
+- `PRIVACY_POLICY.md` - Privacy policy
 
 ## Privacy & Security
 
